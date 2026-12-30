@@ -1,0 +1,11 @@
+compiler=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+cflags=-std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+libm_linked=0
+FMA=0
+-O0 == -O2 == UBSan (cert sha256=e12caaa766cd8709474a5375efcd043327726dbe3bf52a16f00f3727a35d30d4)
+-O0 == -O2 == UBSan (sabotage sha256=9fe39269091b0b8386ef42637ebe3026181841e1ef067d23ea8ade79f481d28c)
+ridge_stretch=PASS ridge_pair_error=PASS q1_tail=PASS
+r_exp_m5=[0x1.b993fe00943f4p-8,0x1.b993fe011b44fp-8] reserved_ratio=[0x1.17c19b3cb17eap-5,0x1.17c19b3d0834cp-5] W_T=[0x1.e84152bac2ffp-4,0x1.e84152bac3362p-4]
+CERT=PASS
+sabotage_control=0 m1_stretch=1 m2_pair=1 m3_cs=1 m4_reserved=1
+SABOTAGE_SUITE=PASS (1 control passed, 4 mutants rejected)

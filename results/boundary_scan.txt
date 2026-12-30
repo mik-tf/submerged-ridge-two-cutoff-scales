@@ -1,0 +1,30 @@
+Adversarial Boundary-Hypothesis Scan Receipt (MT-425)
+Paper: Two Cutoff Scales on a Nearly Exposed Submerged sech^2 Ridge
+Date: 2026-12-30
+Status: PASS
+
+Checked Theorem/Corollary/Lemma parameter boundaries and edge cases:
+
+1. Ridge depth parameter 0 < delta < 1 and b = sqrt((1-delta)/delta) > 0:
+   - Boundary delta -> 0^+ (b -> +infinity): q_1(b) > 2b/pi and q_2(b) > 1/4 hold analytically for all b > 0 and are sampled up to b = 5.0 (q_2 = 152.553135 > 1/4); dual form remains coercive with W(s) < 1 for all L in R.
+   - Boundary delta -> 1^- (b -> 0^+, L = log(1/b) -> +infinity): non-dry-crest regime strictly preserved for every b > 0; no dry-crest BC assumed.
+   - Threshold k = 0: N(0) = 0 (since q_0 = 0 is not strictly less than 0, and constant eta = 1 is not in L^2(R)).
+   - Threshold equality k^2 = q_n: Frobenius indicial exponents at t = +/-1 are double root 0, so any nonzero bounded solution u satisfies u(+/-1) != 0 and eta(x) = u(tanh x) is not in L^2(R); thus k^2 = q_n is a threshold resonance and N(k) = n (counting strictly smaller indices i < n).
+
+2. Theorem 1.2 (First cutoff scale q_1):
+   - All b > 0: 1 / int_0^1 dy/((1+y)(y^2+b^2)) <= q_1(b) <= (b^2 int_0^1 (1-y^2)/(y^2+b^2) dy) / int_0^1 atan^2(y/b) dy, and strict 2b/pi < 1/I_CS(b) <= q_1(b).
+   - Verified separately: (a) 40-digit working-precision RK4 shooting across L in {2, 4, 8, 12, 16} (step-refinement delta < 2.55e-9; observed maximum 2.542e-9), and (b) zero-libm C99 interval enclosures of the Cauchy-Schwarz lower bound at rational b in {1/4, 1/10, 1/50} (C99 does not shoot eigenvalues or evaluate the arctan trial).
+
+3. Theorem 1.3 (Universal spectral gap q_2 > 1/4):
+   - Proved analytically for ALL b > 0 (both L > 0 and L <= 0, i.e., b >= 1): W(s) = (1 + exp(2(s-L)))^-1 < 1 holds for all s >= 0 and all L in R, and a(s) = 1 - exp(-s)/4 >= 3/4 > 0.
+   - Corroborated on finite samples across b in {exp(-128), ..., exp(-2), 0.1, 0.3, 0.7, 1.0, 2.0, 5.0} using direct parity indexing (no eigenvalue threshold filter).
+
+4. Theorem 1.4 (Paired logarithmic cutoff bounds, L > 5, j >= 1):
+   - Upper bound premise L > 5 ensures b = exp(-L) < r = exp(-5) < 2*exp(-5) < 1 and D = L - 5 > 0, with reserved trial Rayleigh quotient <= 5*exp(-5)/(1 - 2*exp(-5)) < 0.035 < 1/4. (At L = 5 the upper bound is undefined.)
+   - Lower bound premise j*pi/(L + 6) <= 1/2 ensures d = q - 1/4 <= 1/4 so q <= 1/2, validating the Hardy absorption step (q/2 <= 1/4) and tail bound (1/4 - q*W(s) >= 1/8 on s >= L + 1).
+   - Lean 4 theorem ridge_pair_error requires L >= 10, J >= 0, S >= 0, and both enclosing bounds lo and hi to yield |L^2*(q - 1/4) - J| <= (40*J + 8*S)/L; applicability to both q_{2j} and q_{2j+1} holds for L >= max(10, 2*j*pi - 6).
+
+5. Theorem 1.5 (Eventual mode-count regimes):
+   - Fixed 0 < k <= 1/2: since q_1(b) ~ 2b/pi -> 0 and q_2(b) > 1/4 for all b > 0, N(k) = 2 for all sufficiently small b > 0 (including the endpoint k = 1/2).
+   - Critical window k^2 = 1/4 + C/L^2 with C > 0 and sqrt(C)/pi not in Z: non-integer hypothesis excludes resonant integer cases C = (j*pi)^2 where the O(L^-3) error band does not determine which side of the pair sits below k^2; verified N(k) = 2 + 2*floor(sqrt(C)/pi).
+   - Fixed k > 1/2: N(k) -> +infinity as b -> 0^+.

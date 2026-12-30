@@ -1,0 +1,12 @@
+⚠ [18250/18254] Replayed SubmergedRidge.Basic
+warning: SubmergedRidge/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran SubmergedRidge.Basic:irArts
+warning: SubmergedRidge/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18254 jobs).
+'SubmergedRidge.ridge_tail_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubmergedRidge.ridge_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubmergedRidge.ridge_sine_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubmergedRidge.ridge_index_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubmergedRidge.ridge_pair_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubmergedRidge.ridge_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker SubmergedRidge.Basic: exit 0

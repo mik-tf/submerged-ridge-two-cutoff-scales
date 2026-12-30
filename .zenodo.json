@@ -1,0 +1,32 @@
+{
+  "title": "Two Cutoff Scales on a Nearly Exposed Submerged sech^2 Ridge",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/submerged-ridge-two-cutoff-scales",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For shallow-water trapped ridge modes -(h(x) eta')' + k^2 h(x) eta = lambda eta on R with normalized depth h(x) = 1 - delta sech^2 x (0 &lt; delta &lt; 1), b = sqrt((1 - delta)/delta) &gt; 0, and L = log(1/b), we prove that the trapped-mode count N(k) strictly below the continuous spectrum threshold k^2 equals #{n &gt;= 0 : q_n &lt; k^2}, where 0 = q_0 &lt; q_1 &lt; q_2 &lt; ... are the eigenvalues of -(p(t) u')' = q u on (-1, 1) with p(t) = (1 - t^2)(t^2 + b^2). In the nearly exposed limit b -&gt; 0^+ (without imposing any dry-crest boundary condition), two distinct cutoff scales emerge: q_1(b) ~ 2b/pi (with q_1(b) &gt; 2b/pi for all b &gt; 0), separated by a universal spectral gap q_2(b) &gt; 1/4 valid for every b &gt; 0 from paired logarithmic cutoffs q_{2j}, q_{2j+1} = 1/4 + (j pi / L)^2 + O_j(L^-3) for j &gt;= 1 (with explicit upper bound for L &gt; 5 and matching lower bound when j pi/(L + 6) &lt;= 1/2). Explicit finite-b bounds yield eventual mode-count regimes: N(k) = 2 for fixed 0 &lt; k &lt;= 1/2, N(k) -&gt; infinity for fixed k &gt; 1/2, and N(k) = 2 + 2 floor(sqrt(C)/pi) along k^2 = 1/4 + C/L^2 for fixed C &gt; 0 with sqrt(C)/pi not in Z. Core algebraic, Hardy-absorption, coordinate-stretching, index-transfer, and asymptotic error inequalities are formally verified in Lean 4 on Mathlib v4.36.0 with zero sorry and standard axioms only, supplemented by a zero-libm C99 interval certifier and 40-digit working-precision mpmath shooting plus binary64 finite-volume checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "shallow-water equations",
+    "trapped waves",
+    "submerged ridge",
+    "Sturm-Liouville theory",
+    "spectral gap",
+    "cutoff wavenumbers",
+    "asymptotic expansion"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "1e44172f658f078c0aeb4665838682bfea53437813724ee15d402071696c9c14",
+  "lines": 49,
+  "theorems": [
+    "SubmergedRidge.ridge_tail_square",
+    "SubmergedRidge.ridge_stretch",
+    "SubmergedRidge.ridge_sine_bound",
+    "SubmergedRidge.ridge_index_transfer",
+    "SubmergedRidge.ridge_pair_error",
+    "SubmergedRidge.ridge_absorption"
+  ],
+  "modules": [
+    "SubmergedRidge"
+  ],
+  "axioms": {
+    "SubmergedRidge.ridge_tail_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SubmergedRidge.ridge_stretch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SubmergedRidge.ridge_sine_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SubmergedRidge.ridge_index_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SubmergedRidge.ridge_pair_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SubmergedRidge.ridge_absorption": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

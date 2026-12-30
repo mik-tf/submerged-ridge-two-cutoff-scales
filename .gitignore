@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.lake/
+build/
+*.aux
+*.log
+code/.build_c99/

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Two Cutoff Scales on a Nearly Exposed Submerged sech^2 Ridge"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/submerged-ridge-two-cutoff-scales"
+license: CC-BY-4.0
+keywords:
+  - shallow-water equations
+  - trapped waves
+  - submerged ridge
+  - Sturm-Liouville theory
+  - spectral gap
+  - cutoff wavenumbers
+  - asymptotic expansion
