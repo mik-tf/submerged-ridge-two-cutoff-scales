@@ -2,7 +2,7 @@
 title: "Two ways an underwater ridge traps ocean waves"
 description: "A plain-language introduction to the paper: as a smooth underwater ridge rises close to the sea surface, one wave mode becomes easy to trap at very low frequency while all higher trapped modes cluster above a sharp universal threshold."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Two ways an underwater ridge traps ocean waves"
 
 **Keywords.** shallow-water waves; trapped modes; underwater ridge; spectral gap; cutoff scales.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822543](https://doi.org/10.5281/zenodo.25822543). Preprint. CC BY 4.0.*
 
 An underwater mountain ridge can act like a wave guide in the open ocean. Long water waves that try to cross the ridge see shallower water at the crest and deeper water on both sides, so certain waves cannot escape to deep water and instead travel along the ridge forever. How many distinct trapped wave shapes can ride along a ridge of a given width and height, and what happens when the ridge rises almost all the way to the sea surface? It accompanies the research paper *Two Cutoff Scales on a Nearly Exposed Submerged $\mathrm{sech}^2$ Ridge*, which contains the full mathematical proofs.
 

@@ -2,7 +2,7 @@
 title: "Two Cutoff Scales on a Nearly Exposed Submerged sech^2^ Ridge"
 description: "Trapped shallow-water ridge modes on a submerged sech^2 profile exhibit two distinct cutoff scales in the nearly exposed limit: an odd cutoff q_1 asymptotic to 2b/pi separated by a universal spectral gap q_2 greater than 1/4 from paired logarithmic cutoffs clustering above 1/4."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 76B15, 35P15 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822543](https://doi.org/10.5281/zenodo.25822543). Preprint. CC BY 4.0.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -416,7 +416,7 @@ The singular collapse of a smooth submerged $\mathrm{sech}^2$ ridge toward expos
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the zero-libm C99 interval certifier, Python verification scripts, and figure generator in `code/`, archived verification logs in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. The code and data are archived at https://github.com/mik-tf/submerged-ridge-two-cutoff-scales; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the zero-libm C99 interval certifier, Python verification scripts, and figure generator in `code/`, archived verification logs in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. The code and data are archived at https://github.com/mik-tf/submerged-ridge-two-cutoff-scales (DOI: 10.5281/zenodo.25822543).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
